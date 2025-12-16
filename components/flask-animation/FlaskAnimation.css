@@ -1,0 +1,72 @@
+.flask-container {
+  display: inline-block;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.flask-svg {
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+/* Bubble animations - activated on hover */
+.flask-container:hover .bubble {
+  animation: rotateAndFloat 3s ease-in-out infinite;
+}
+
+.flask-container:hover .bubble-1 {
+  animation-delay: 0s;
+}
+
+.flask-container:hover .bubble-2 {
+  animation-delay: 0.5s;
+}
+
+.flask-container:hover .bubble-3 {
+  animation-delay: 1s;
+}
+
+.flask-container:hover .bubble-4 {
+  animation-delay: 1.5s;
+}
+
+.flask-container:hover .bubble-5 {
+  animation-delay: 0.8s;
+}
+
+.flask-container:hover .bubble-6 {
+  animation-delay: 0.3s;
+}
+
+@keyframes rotateAndFloat {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+    opacity: 0.5;
+  }
+  25% {
+    transform: translate(8px, -10px) rotate(90deg);
+    opacity: 0.7;
+  }
+  50% {
+    transform: translate(0, -20px) rotate(180deg);
+    opacity: 0.8;
+  }
+  75% {
+    transform: translate(-8px, -10px) rotate(270deg);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate(0, 0) rotate(360deg);
+    opacity: 0.5;
+  }
+}
+
+/* Optional: Add subtle flask wobble on hover */
+.flask-container:hover {
+  animation: flaskWobble 0.5s ease-in-out;
+}
+
+@keyframes flaskWobble {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(2deg); }
+  75% { transform: rotate(-2deg); }
+}
